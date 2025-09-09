@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pollo Frito Exótico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Trebuchet MS', sans-serif;
+      background: linear-gradient(135deg, #ffb347, #ffcc33, #ff6347);
+      color: #2c2c2c;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: radial-gradient(circle, #fff7d1, #ffb347, #ff6347);
+      color: #2c2c2c;
+    }
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px #fff;
+    }
+    header p {
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 25px;
+      box-shadow: 0px 10px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+    }
+    .galeria img:hover {
+      transform: scale(1.07);
+      box-shadow: 0px 15px 30px rgba(0,0,0,0.5);
+    }
+
+    .sabores {
+      background: linear-gradient(90deg, #ffcc70, #ff8177, #cf556c);
+      padding: 60px 20px;
+      color: #fff;
+      text-align: center;
+      border-top-left-radius: 50px;
+      border-top-right-radius: 50px;
+    }
+    .sabores h2 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px #000;
+    }
+    .sabores .opciones {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+    .sabores .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    .sabores .card:hover {
+      transform: translateY(-8px) scale(1.05);
+    }
+    .sabores .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+    }
+    .sabores .card p {
+      font-size: 1rem;
+    }
+
+    footer {
+      background: #2c2c2c;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍗 Pollo Frito Exótico 🍗</h1>
+    <p>¡Sabores únicos que nunca has probado!</p>
+  </header>
+
+  <section class="galeria">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.5AoI14DF_TjoWDtoBUdvgAHaEK?r=0&cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pollo Frito Dorado">
+    <img src="https://thumbs.dreamstime.com/b/pollo-frito-24728447.jpg" alt="Pollo Frito Clásico">
+    <img src="https://cdn.pixabay.com/photo/2018/03/29/02/55/food-3271156_1280.jpg" alt="Pollo Frito Delicioso">
+  </section>
+
+  <section class="sabores">
+    <h2>Pollo Frito con Sabores</h2>
+    <div class="opciones">
+      <div class="card">
+        <h3>🔥 Picante Infernal</h3>
+        <p>Un toque ardiente para los amantes del picante.</p>
+      </div>
+      <div class="card">
+        <h3>🍯 Miel Tropical</h3>
+        <p>Dulce, jugoso y con un sabor caribeño único.</p>
+      </div>
+      <div class="card">
+        <h3>🌿 Hierbas Aromáticas</h3>
+        <p>Sabores frescos que elevan lo clásico.</p>
+      </div>
+      <div class="card">
+        <h3>🍋 Limón Exótico</h3>
+        <p>Un giro cítrico que sorprende el paladar.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Pollo Frito Exótico - Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
